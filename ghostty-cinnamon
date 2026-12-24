@@ -1,0 +1,4 @@
+#!/bin/sh
+# Nemo starts the terminal with the selected folder as its working directory.
+directory=$(pwd -P) || exit 1
+exec ghostty --gtk-single-instance=false --window-inherit-working-directory=false --working-directory="$directory" "$@"
