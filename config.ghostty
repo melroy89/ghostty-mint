@@ -1,0 +1,12 @@
+theme = Mint Dark
+
+# Remove the leading # from any setting below to enable it.
+
+# Use DejaVu Sans Mono with Nerd Font icons. Install the font first.
+# font-family = DejaVuSansM Nerd Font
+
+# Set the terminal text size in points.
+font-size = 10
+
+# Close windows, tabs, and splits without prompting, even with running processes.
+# confirm-close-surface = false
