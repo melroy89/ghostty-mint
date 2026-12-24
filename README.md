@@ -9,6 +9,8 @@ Both themes include the original foreground, background, and 16 ANSI colors. The
 | Mint Dark  | `#29292E`  | `#F6F5F4`  |
 | Mint Light | `#F8F8F9`  | `#2E3436`  |
 
+![Ghostty running Mint Dark](ghostty_mint_dark_theme.png)
+
 ## Install
 
 Requires Ghostty 1.2 or newer. Run these commands from the repository root:
